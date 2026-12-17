@@ -6,6 +6,7 @@ on:
       - copilot/build-apk-20261217
     paths:
       - .github/workflows/build-apk.yml
+      - SLEEP_XIT_Android_Project.zip
 
 jobs:
   build:
